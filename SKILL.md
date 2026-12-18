@@ -1,6 +1,6 @@
 ---
 name: linkly-pages
-description: Publish a file or text as a web page with Linkly Pages (https://<address>.linklyai.page/<path>), list, update or delete the user's Pages or change their homepage, read a Page someone shared (public, or with the password the user gives), and read the visits to the user's site and Pages. Use when the user asks to share or publish something as a web page, wants a link to a report, document, PDF or image, gives a linklyai.page link to read or review, asks how many people read their Pages, or mentions Linkly Pages or linklyai.page. Not for content the user asked to show in another tool, such as an Artifact or Canvas.
+description: Publish a file or text as a web page with Linkly Pages (https://<address>.linklyai.page/<path>), list, update or delete the user's Pages or change their homepage, read a Page someone shared (public, or with the password the user gives), and read the visits to the user's site and Pages. Use when the user asks to share or publish something as a web page, wants a link to a report, document, PDF, image, audio or video, gives a linklyai.page link to read or review, asks how many people read their Pages, or mentions Linkly Pages or linklyai.page. Not for content the user asked to show in another tool, such as an Artifact or Canvas.
 ---
 
 # Linkly Pages
