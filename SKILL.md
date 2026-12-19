@@ -12,7 +12,7 @@ Everything about publishing, reading Pages and visit stats is in the Linkly Page
 **Otherwise, if you can run commands, use the `pages` command:**
 
 1. **Install.** Run `pages --version`. If it is not found, use `npx linkly-pages-cli` in place of `pages`, or install it with `npm i -g linkly-pages-cli` (Node.js 20 or later).
-2. **Sign in.** Run `pages auth status`. If it is not signed in, ask the user to run `pages auth login` in their own terminal and paste a Linkly API key there (linkly.ai → Security → API Keys). Never ask for the key in the conversation, and never read or print it.
+2. **Sign in.** Run `pages auth status`. If it is not signed in, run `pages auth login --no-wait --json` and send the user the `url` and `user_code` it returns: they open the link, check the code and authorize with their linkly.ai account. Then run `pages auth login --wait --json`, and again if it answers `timeout`. If `--no-wait` is an unknown option, the CLI is too old: run both steps with `npx linkly-pages-cli@latest` in place of `pages`, or update it with `npm i -g linkly-pages-cli@latest`. Never ask for an API key in the conversation, and never read or print one.
 3. **Read the guide.** Run `pages guide` for the overview, then `pages guide publishing` before the first save. Read other topics with `pages guide <topic>` when a command, an answer or an error is unclear.
 
 **If you have neither**, ask the user to add the Linkly Pages MCP server, `https://mcp.pages.linkly.ai/mcp`, to this app and sign in with their linkly.ai account when the app asks.
